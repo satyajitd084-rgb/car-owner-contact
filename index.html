@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <title>Contact Car Owner</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 22px; background: #080808; color: #fff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    }
+    main {
+      width: min(100%, 440px); text-align: center; padding: 34px 24px 28px;
+      border: 2px solid #e8b923; border-radius: 25px;
+      background: linear-gradient(160deg, #191919, #090909);
+      box-shadow: 0 14px 45px #0009;
+    }
+    .car { font-size: 44px; margin-bottom: 8px; }
+    h1 { margin: 0; font-size: clamp(30px, 8vw, 42px); letter-spacing: 1px; }
+    h2 { margin: 5px 0 18px; color: #f5c629; font-size: 23px; }
+    p { color: #d2d2d2; line-height: 1.5; margin: 0 0 24px; }
+    a {
+      display: flex; align-items: center; justify-content: center; gap: 12px;
+      width: 100%; min-height: 66px; border-radius: 14px;
+      background: #f5c629; color: #111; text-decoration: none;
+      font-size: 21px; font-weight: 800; letter-spacing: .4px;
+      box-shadow: 0 5px 0 #a77d08;
+    }
+    a:active { transform: translateY(2px); box-shadow: 0 3px 0 #a77d08; }
+    .hint { font-size: 13px; margin: 18px 0 0; color: #aaa; }
+    .privacy { font-size: 12px; margin-top: 22px; color: #858585; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="car" aria-hidden="true">🚘</div>
+    <h1>CAR OWNER</h1>
+    <h2>NOT NEARBY?</h2>
+    <p>Need to contact the vehicle owner?<br>Tap the button below to place a call.</p>
+    <a href="tel:+919679027524" aria-label="Call car owner">
+      <span aria-hidden="true">☎</span> CALL OWNER
+    </a>
+    <div class="hint">Your phone app will open to place the call.</div>
+    <div class="privacy">Please contact only for genuine vehicle-related matters.</div>
+  </main>
+</body>
+</html>
